@@ -1,4 +1,5 @@
-# App01: Distance Converter
+# App01: Distance Converter 
+# Author: Marius Boncica
 ## Description
 This App allows the user to convert distances measured in one unit of distance into another unit of distance, for example it will convert a distance measured in miles into the same distance measured in feet.
 
@@ -35,6 +36,15 @@ Only one of the the following features is required to achieve an outstanding app
 13. A Mobile Phone App version of the distance converter or
 14. A console version that offers a choice of at least 6 different units of length 
 ([See Unit Converters](https://www.unitconverters.net/))
+
+#PROGRESS
+##STAGE 1
+###ACTIVITY DIAGRAM
+<img width="403" alt="activity diagram" src="https://user-images.githubusercontent.com/102974083/216578902-d380ae5c-a66a-4b49-bb4c-4c42f9bd65ab.png">
+###UML CLASS DIAGRAM
+<img width="119" alt="class diagram" src="https://user-images.githubusercontent.com/102974083/216579094-e15962be-36fc-4afe-bc9c-d2260b842ec4.png">
+###TEST STAGE1
+<img width="344" alt="appstage1" src="https://user-images.githubusercontent.com/102974083/216579162-158eec0f-de87-49fb-ab18-013a416cc582.png">
 
 ## UML Design
 ### Activity Diagram
