@@ -45,6 +45,9 @@ Only one of the the following features is required to achieve an outstanding app
 <img width="119" alt="class diagram" src="https://user-images.githubusercontent.com/102974083/216579094-e15962be-36fc-4afe-bc9c-d2260b842ec4.png">
 ###TEST STAGE1
 <img width="344" alt="appstage1" src="https://user-images.githubusercontent.com/102974083/216579162-158eec0f-de87-49fb-ab18-013a416cc582.png">
+##St
+<img width="398" alt="miles meter feet stage2" src="https://user-images.githubusercontent.com/102974083/216597537-a1577ff2-9bf0-465f-859e-8895ce29af97.png">
+age 2
 
 ## UML Design
 ### Activity Diagram
