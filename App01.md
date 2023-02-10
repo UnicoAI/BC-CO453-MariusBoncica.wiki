@@ -48,6 +48,15 @@ Only one of the the following features is required to achieve an outstanding app
 ##St
 <img width="398" alt="miles meter feet stage2" src="https://user-images.githubusercontent.com/102974083/216597537-a1577ff2-9bf0-465f-859e-8895ce29af97.png">
 age 2
+## STAGE 2 REFACTORING
+###TESTING
+<img width="658" alt="version 6 refactoring" src="https://user-images.githubusercontent.com/102974083/218120659-5fdf6e6d-c2a9-409a-982b-7ddb2918c100.png">
+###CODE MATRIX VERSION 1
+<img width="652" alt="code matrix app1 v1" src="https://user-images.githubusercontent.com/102974083/218120735-e5072818-8570-4414-8d16-78ac5a9b2ce7.png">
+###CODE MATRIX VERSION 2
+<img width="828" alt="code matrix app1 v2" src="https://user-images.githubusercontent.com/102974083/218120825-a8861f3d-6871-42ff-8f17-b18d73c94408.png">
+
+
 
 ## UML Design
 ### Activity Diagram
