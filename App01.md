@@ -41,8 +41,7 @@ Only one of the the following features is required to achieve an outstanding app
 ##STAGE 1
 ###ACTIVITY DIAGRAM
 <img width="403" alt="activity diagram" src="https://user-images.githubusercontent.com/102974083/216578902-d380ae5c-a66a-4b49-bb4c-4c42f9bd65ab.png">
-###UML CLASS DIAGRAM
-<img width="119" alt="class diagram" src="https://user-images.githubusercontent.com/102974083/216579094-e15962be-36fc-4afe-bc9c-d2260b842ec4.png">
+
 ###TEST STAGE1
 <img width="344" alt="appstage1" src="https://user-images.githubusercontent.com/102974083/216579162-158eec0f-de87-49fb-ab18-013a416cc582.png">
 ##St
@@ -59,29 +58,42 @@ age 2
 
 
 ## UML Design
+
 ### Activity Diagram
+<img width="403" alt="activity diagram" src="https://user-images.githubusercontent.com/102974083/216578902-d380ae5c-a66a-4b49-bb4c-4c42f9bd65ab.png">
+
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+![Activity Diagram]
+<img width="403" alt="activity diagram" src="https://user-images.githubusercontent.com/102974083/216578902-d380ae5c-a66a-4b49-bb4c-4c42f9bd65ab.png">
+
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+<img width="119" alt="class diagram" src="https://user-images.githubusercontent.com/102974083/222477428-fd82a145-01df-4ab6-bef8-3f8b5ab4d93b.png">
+<img width="604" alt="class diagramm app01 relations" src="https://user-images.githubusercontent.com/102974083/222478876-c2c4b068-7d5f-4b04-859d-6e3ca864d5c9.png">
+
 
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](<img width="658" alt="version 6 refactoring" src="https://user-images.githubusercontent.com/102974083/218120659-5fdf6e6d-c2a9-409a-982b-7ddb2918c100.png">)
+![Screen Shot](
+<img width="344" alt="appstage1" src="https://user-images.githubusercontent.com/102974083/222477526-f0254fa0-1e88-4f1c-b8b0-7536484a547f.png">
+)
 ### Screen Shot 2 
 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
-<img width="658" alt="version 6 refactoring" src="https://user-images.githubusercontent.com/102974083/218120659-5fdf6e6d-c2a9-409a-982b-7ddb2918c100.png">
+
+<img width="256" alt="testp50" src="https://user-images.githubusercontent.com/102974083/222477810-e386fcdb-571f-4db9-9f33-b3a7dabb90e4.png">
+
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
+<img width="373" alt="testp40" src="https://user-images.githubusercontent.com/102974083/222477905-fe1f7b82-1c60-48c9-b816-6788b99d6a66.png">
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
@@ -104,9 +116,11 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |  | Please enter a valid choice |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |   | Please enter a valid choice |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | | Please enter a valid choice |
+### WEB Application
+<img width="345" alt="Distance converter web app" src="https://user-images.githubusercontent.com/102974083/222478619-d7fd5953-cc7d-4a08-acf9-c7f6791ed622.png">
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
