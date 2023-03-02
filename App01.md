@@ -98,11 +98,12 @@ Screen shots showing that the outstanding features are working
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
+<img width="577" alt="testUnitApp01" src="https://user-images.githubusercontent.com/102974083/222534766-53b014f0-0599-4278-b498-90bd95e25dc8.png">
+
 
 ![Unit Testing](<img width="344" alt="appstage1" src="https://user-images.githubusercontent.com/102974083/216579162-158eec0f-de87-49fb-ab18-013a416cc582.png">)
 
-*This screen shot needs replacing by the students own unit testing*
+
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -117,16 +118,16 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |  | Please enter a valid choice |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |   | Please enter a valid choice |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | | Please enter a valid choice |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|    | Error Message & repeat |passed|
+| 02 | Invalid distance | miles = -50 | Error Message & repeat |    | Error Message & repeat|passed|
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message & repeat |passed|
 ### WEB Application
 <img width="345" alt="Distance converter web app" src="https://user-images.githubusercontent.com/102974083/222478619-d7fd5953-cc7d-4a08-acf9-c7f6791ed622.png">
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. A mobile version of this app can be created for mobile devices.
+2. This app can be made in a GUI for enhanced user experience
+3. To provide an additional layer of confirmation, a prompt can be added for users to confirm their unit selection before proceeding.
+4. After a convertion, a prompt could be added to restart the app if necessary.
+5. After a convertion, a prompt could be added to restart the app if necessary.
