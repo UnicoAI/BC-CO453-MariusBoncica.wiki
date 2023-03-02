@@ -39,8 +39,9 @@ Only one of the the following features is required to achieve an outstanding app
 
 #PROGRESS
 ##STAGE 1
-###ACTIVITY DIAGRAM
-<img width="403" alt="activity diagram" src="https://user-images.githubusercontent.com/102974083/216578902-d380ae5c-a66a-4b49-bb4c-4c42f9bd65ab.png">
+<img width="349" alt="web app1" src="https://user-images.githubusercontent.com/102974083/222480613-1a2b6321-61f7-4e98-8500-b4e4e9678da6.png">
+
+<img width="657" alt="test1p10" src="https://user-images.githubusercontent.com/102974083/222480485-78e388f7-5fe6-4670-8e52-f01bffa6dd6d.png">
 
 ###TEST STAGE1
 <img width="344" alt="appstage1" src="https://user-images.githubusercontent.com/102974083/216579162-158eec0f-de87-49fb-ab18-013a416cc582.png">
