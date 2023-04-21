@@ -25,18 +25,29 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+**
+<img width="539" alt="Use Case diagram Student marks" src="https://user-images.githubusercontent.com/102974083/233580730-19d026b8-c132-491e-96ec-8ae2b7d90d6f.png">
+
 ### UML: Class Diagram 
-*to be inserted by the student*
+**
+<img width="209" alt="app03diagram" src="https://user-images.githubusercontent.com/102974083/233586630-c9f3cc74-74ee-45f4-bb91-de14dd7f0d52.png">
+
 ## Testing
 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
 ![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+<img width="325" alt="app03 student marks1" src="https://user-images.githubusercontent.com/102974083/233587034-8db8f6eb-b50d-49cb-ac0d-0326a2b0769e.png">
+<img width="250" alt="app03 student marks2" src="https://user-images.githubusercontent.com/102974083/233587041-95c75ff6-eae1-485c-94c8-6d8cbe10d774.png">
+<img width="667" alt="student1" src="https://user-images.githubusercontent.com/102974083/233587044-3f129ab7-0d41-4ee3-9b20-21ba21da0823.png">
+<img width="362" alt="student2" src="https://user-images.githubusercontent.com/102974083/233587045-14609bcc-f050-4384-b859-c34c1944d4a8.png">
+<img width="176" alt="student3" src="https://user-images.githubusercontent.com/102974083/233587047-3d3c6d66-6934-4177-bd9f-3876149654d2.png">
+
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
