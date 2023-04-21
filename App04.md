@@ -27,12 +27,24 @@ The user can:-
 10. Save posts in a database
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+**
+<img width="518" alt="ap04diagram" src="https://user-images.githubusercontent.com/102974083/233588762-10cfd627-ebb8-48f4-b0e5-1355feec0fe5.png">
+
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
 *Just add a screen shot of the 9 features listed*
+<img width="362" alt="student2" src="https://user-images.githubusercontent.com/102974083/233588939-34420f39-76e9-4b3d-8efa-3dedc3e0e34b.png">
+<img width="176" alt="student3" src="https://user-images.githubusercontent.com/102974083/233588942-90786eb7-c528-4c8c-9ed3-330364e27795.png">
+<img width="215" alt="network remove" src="https://user-images.githubusercontent.com/102974083/233588943-82beeff2-9c16-478e-a059-2d3f7f47702c.png">
+<img width="226" alt="network1" src="https://user-images.githubusercontent.com/102974083/233588947-1e712e50-6411-4da3-ad79-b4216e4845e5.png">
+<img width="230" alt="network2" src="https://user-images.githubusercontent.com/102974083/233588949-5ac333da-3ff5-4832-96e7-cda06fa3b98e.png">
+<img width="251" alt="network3" src="https://user-images.githubusercontent.com/102974083/233588952-0ebaf701-3b8b-4ffb-ac52-50d356ba35da.png">
+<img width="230" alt="network4 like unlike" src="https://user-images.githubusercontent.com/102974083/233588954-1e040499-5cd5-4ac6-9ce7-9616cc1810db.png">
+<img width="239" alt="network5" src="https://user-images.githubusercontent.com/102974083/233588960-811c182b-6bd8-49fb-935e-d2132df44115.png">
+<img width="667" alt="student1" src="https://user-images.githubusercontent.com/102974083/233588962-e0fcacff-81bb-4ba2-93eb-2c0e4038cbc2.png">
+
 ### Black Box Testing
 *NONE*
 ## Evaluation (10 Marks)
