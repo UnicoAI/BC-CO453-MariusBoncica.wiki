@@ -6,7 +6,7 @@ Welcome to the BC-CO453-MariusBoncica wiki!
 **Student ID**: | 22045429 |
 **Course:** | Computing |
 **Module**: | CO453     |
-**Started**: | January 2022 |    
+**Started**: | January 2023 |    
 
 1. App01: Distance Converter
 2. App02: BMI Calculator
