@@ -1,5 +1,5 @@
 Welcome to the BC-CO453-MariusBoncica wiki!
-# C# Console Applications App01 to App05
+# C# Console Applications App01 to App06
 | Author | Details |
 | ---- | ---- |
 **Name**: | Marius Boncica  |
@@ -12,6 +12,6 @@ Welcome to the BC-CO453-MariusBoncica wiki!
 2. App02: BMI Calculator
 3. App03: Students Marks
 4. App04: Social Network
-5. App05: R-P-S Game 
+5. App05: R-P-S Game: Console, Window Form And Web
 6. App06: RPG Mono Game
 
