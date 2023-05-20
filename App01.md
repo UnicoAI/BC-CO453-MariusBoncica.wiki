@@ -41,77 +41,123 @@ Only one of the the following features is required to achieve an outstanding app
 ##STAGE 1
 
 
-<img width="349" alt="web app1" src="https://user-images.githubusercontent.com/102974083/222480613-1a2b6321-61f7-4e98-8500-b4e4e9678da6.png">
-
 <img width="657" alt="test1p10" src="https://user-images.githubusercontent.com/102974083/222480485-78e388f7-5fe6-4670-8e52-f01bffa6dd6d.png">
 
 ###TEST STAGE1
+
 <img width="344" alt="appstage1" src="https://user-images.githubusercontent.com/102974083/216579162-158eec0f-de87-49fb-ab18-013a416cc582.png">
-##St
+
+##Stage2
+
 <img width="398" alt="miles meter feet stage2" src="https://user-images.githubusercontent.com/102974083/216597537-a1577ff2-9bf0-465f-859e-8895ce29af97.png">
+
+Test Stage 2
+
 <img width="577" alt="testUnitApp01" src="https://user-images.githubusercontent.com/102974083/233579559-13e850b2-0147-46ad-9095-29d2945d2df0.png">
 
 
-## STAGE 2 REFACTORING
+## STAGE 3 REFACTORING
 
 <img width="242" alt="INTRO PROGRAM" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/d00eb30f-1a16-48c4-97b0-c2db56fea148">
-<img wid
+
 <img width="268" alt="meters to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/e69143bc-707a-4a02-bf74-6a0e2c703e4a">
+
 <img width="299" alt="milimeters to feet" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/9e749763-aefa-45a0-b11b-d2dc4bae3fbd">
+
 <img width="295" alt="CENTIMETER TO INCHES" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/05c4c33b-e778-47db-891e-4942e7aaec55">
+
 <img width="331" alt="feet to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/17920b8b-a1c0-4465-9f76-bd3ee94ef80b">
+
 <img width="242" alt="INTRO PROGRAM" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/314e868a-034b-47f4-a749-b140b01374d0">
+
 <img width="290" alt="km to inches" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/d6be8b5c-f000-4ab2-b807-b22fd993a158">
+
 <img width="280" alt="km to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/9e382f1e-386e-4975-af18-d0a8772309d8">
+
 <img width="293" alt="lightyears to kilometers" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/3ad3dbae-6ad8-4771-a614-cc3c31d47dde">
+
 <img width="313" alt="MENU OPTION" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/35d20561-bc0b-40f6-aaf4-33319fd87f60">
+
 <img width="241" alt="meters to feet" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/87d22b9b-565e-43a1-8a1c-98ae748a8d7a">
+
 <img width="265" alt="meters to kilometres" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/e536210e-fb38-4fc9-ba5a-c623d9f796c5">
+
 <img width="268" alt="meters to meters" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8c824604-a125-4428-9819-fa808ceb0279">
 th="331" alt="feet to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/91611817-1fd3-4c3e-af4f-ccf02523da39">
 
 
 ###TESTING
+
 <img width="658" alt="version 6 refactoring" src="https://user-images.githubusercontent.com/102974083/218120659-5fdf6e6d-c2a9-409a-982b-7ddb2918c100.png">
 
 <img width="290" alt="km to inches" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/14ad4b0e-c17e-4547-ad63-0d6b5aaad2b4">
+
 <img width="280" alt="km to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/c09ce580-b3fe-4d89-9435-c2191dc46729">
+
 <img width="293" alt="lightyears to kilometers" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/6b227e60-9c5a-4fb9-a8e8-7d0881d26f1e">
+
 <img width="241" alt="meters to feet" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/6f87fed7-533a-4707-9818-817bec96cd59">
+
 <img width="265" alt="meters to kilometres" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4974338b-418b-4c84-ae87-ccd7f4bc10d5">
+
 <img width="268" alt="meters to meters" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/d89e75e9-4855-42b0-a9a2-cec512ab3ecd">
+
 <img width="268" alt="meters to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/97b799f8-5858-42d4-aecf-f170f0c92e8b">
+
 <img width="299" alt="milimeters to feet" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/3ee7b803-a0e5-4cb4-b71c-7acdbb2cd90b">
+
 <img width="295" alt="CENTIMETER TO INCHES" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/2ae56445-e46c-4c6a-bdbc-0655def6128e">
+
 <img width="331" alt="feet to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/b0c1a9d5-527f-454f-ac04-bd669fd70609">
+
 
 ###UNIT TESTING
 
 <img width="597" alt="TOTAL TESTS" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/e6e5af2a-9f10-4bec-aed4-cdd8bcccac9f">
+
 <img width="583" alt="UNIT TEST DISTANCE CONVERTER" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8b9d9dff-88a0-4f72-9186-23e1b596dfa9">
+
 <img width="295" alt="CENTIMETER TO INCHES" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/9e44c87c-9cdc-4cda-8130-67c922b1d864">
+
 <img width="331" alt="feet to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/a01ca979-e163-4ad3-b17b-98145482b679">
+
 <img width="290" alt="km to inches" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/1bcad5c8-e5a6-4bd6-8abc-796f7ca06c37">
+
 <img width="280" alt="km to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/f5ffc3e7-77bd-4494-b6ba-84f671daa2c2">
 <img width="293" alt="lightyears to kilometers" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/5166f0c0-c58b-424e-8851-9cc206675660">
+
 <img width="241" alt="meters to feet" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/415b6b7d-bc5b-4937-9043-202fcec8d151">
+
 <img width="265" alt="meters to kilometres" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/48f8bbc0-33f0-481e-ae92-651414c0136e">
+
 <img width="268" alt="meters to meters" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/637fde77-5f0b-49b1-b337-357ce791bf86">
 <img width="268" alt="meters to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/53b51b3d-2d2e-4ad8-bf59-bb73ae151ba0">
+
 <img width="299" alt="milimeters to feet" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/17d711ed-37ba-434a-a39f-38f1da7cfcfc">
+
 <img width="347" alt="TEST UNICONVERTER 3" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/efbd2a11-41a5-4a37-b463-5a51c7b13eaf">
+
 <img width="590" alt="Test UNIT CONVERTER 2" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/72c630aa-8643-4dd0-9663-d6f3a0ceea32">
 
 ###CODE MATRIX VERSION 1
+
 <img width="652" alt="code matrix app1 v1" src="https://user-images.githubusercontent.com/102974083/218120735-e5072818-8570-4414-8d16-78ac5a9b2ce7.png">
+
 ###CODE MATRIX VERSION 2
+
+
 <img width="828" alt="code matrix app1 v2" src="https://user-images.githubusercontent.com/102974083/218120825-a8861f3d-6871-42ff-8f17-b18d73c94408.png">
+
 <img width="596" alt="MATRIX GENERAL" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/878f309c-5518-4a51-80df-b20780061ec2">
+
 <img width="590" alt="MATRIX DISTANCE CONVERTER" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/ddd609af-c926-4c6e-a2b7-02d5b87d019f">
 
 
 
 ## UML Design
+
+<img width="290" alt="APP01 DIAGRAM" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/3e0f25b7-2a48-4e33-a1f3-2e73557e1bfa">
+
 
 ### Activity Diagram
 
