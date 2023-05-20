@@ -37,7 +37,6 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
 <img width="325" alt="app03 student marks1" src="https://user-images.githubusercontent.com/102974083/233587034-8db8f6eb-b50d-49cb-ac0d-0326a2b0769e.png">
 <img width="250" alt="app03 student marks2" src="https://user-images.githubusercontent.com/102974083/233587041-95c75ff6-eae1-485c-94c8-6d8cbe10d774.png">
 <img width="667" alt="student1" src="https://user-images.githubusercontent.com/102974083/233587044-3f129ab7-0d41-4ee3-9b20-21ba21da0823.png">
