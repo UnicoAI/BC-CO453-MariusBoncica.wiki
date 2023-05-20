@@ -138,6 +138,6 @@ Version 2 Refactored
 ## Evaluation
 1. Adding user login possibility to limit access to database.
 2. Adding a student alert when grades are modified.
-3.Adding function to enable to download data into a file format of csv.
-4.I is a simple database but can be improved by adding classes and courses classes with the marks received.
-5. It can be improved by extending the web version to an Android/Ios Application that can be downloaded from playstore.
+3. Adding function to enable to download data into a file format of csv.
+4. It is a simple database but can be improved by adding classes and courses classes with the marks received.
+5. It can be improved by extending the web version to an Android/Ios Application that can be downloaded from Playstore.
