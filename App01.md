@@ -230,8 +230,6 @@ Screen shots showing that the outstanding features are working
 <img width="859" alt="WEBAPPMILESTO METERS" src="https://user-images.githubusercontent.com/102974083/233579931-61c3508b-70d3-4d18-a7bd-64551dd33e71.png">
 <img widt
 <img width="347" alt="TEST UNICONVERTER 3" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/a3323fa6-41ab-4882-9781-3de857c3f653">
-Final Unit Test
-h="577" alt="testUnitApp01" src="https://user-images.githubusercontent.com/102974083/233579935-a722eb60-92a2-41e8-8ef4-2aea1559d0df.png">
 
 Final Web Version
 
@@ -252,5 +250,5 @@ Final Web Version
 1. A mobile version of this app can be created for mobile devices.
 2. This app can be made in a GUI for enhanced user experience
 3. To provide an additional layer of confirmation, a prompt can be added for users to confirm their unit selection before proceeding.
-4. After a convertion, a prompt could be added to restart the app if necessary.
-5. After a convertion, a prompt could be added to restart the app if necessary.
+4. After a conversion, a prompt could be added to restart the app if necessary.
+5. After a conversion, a prompt could be added to restart the app if necessary.
