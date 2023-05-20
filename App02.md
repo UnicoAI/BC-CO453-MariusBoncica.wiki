@@ -67,8 +67,8 @@ Refactored Diagram
 
 ![BMI Calculator]()   
 
-### Web Screen Shots 
-  .0
+### Console App Screen Shots Stage 1 
+  
 <img width="304" alt="BM1 TEST1" src="https://user-images.githubusercontent.com/102974083/222536344-d5bce1b6-5338-4e76-b283-146fbaa86dfd.png">
 <img width="307" alt="BMITEST1" src="https://user-images.githubusercontent.com/102974083/222536412-6689dce8-4c43-416f-b2b4-bd49e80ed5a7.png">
 <img width="516" alt="BMITEST2" src="https://user-images.githubusercontent.com/102974083/222536429-a771e140-9101-4a90-81d1-6cb3c5b333a2.png">
@@ -76,7 +76,8 @@ Refactored Diagram
 <img width="307" alt="BMITEST1" src="https://user-images.githubusercontent.com/102974083/233580181-13fb509c-60ca-4af5-bb11-832ff116f939.png">
 <img width="516" alt="BMITEST2" src="https://user-images.githubusercontent.com/102974083/233580183-f653ad05-80fc-44d5-874a-b3a502da4ae3.png">
 <img width="485" alt="BMITEST4" src="https://user-images.githubusercontent.com/102974083/233580185-e064b69f-ad32-4930-ad68-285fce4b1e6a.png">
-<img width="577" alt="testUnitApp01" src="https://user-images.githubusercontent.com/102974083/233580187-e7871de6-e1b6-45cf-aa95-47219c39ab29.png">
+
+Web Screensohts Stage1
 <img width="349" alt="web app1" src="https://user-images.githubusercontent.com/102974083/233580188-34cb34e1-bfd5-49ed-8255-7e0c2ae62ef8.png">
 <img width="944" alt="Web Appindex" src="https://user-images.githubusercontent.com/102974083/233580189-baed65e1-eba5-4301-8899-2b4ea8bf2a5d.png">
 <img width="880" alt="WEBAPP FEETTO METERS" src="https://user-images.githubusercontent.com/102974083/233580190-28aca874-88c2-4efd-88f1-d0e57ee0a983.png">
