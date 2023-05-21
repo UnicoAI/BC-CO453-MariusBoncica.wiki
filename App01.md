@@ -53,7 +53,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 Test Stage 2
 
-<img width="577" alt="testUnitApp01" src="https://user-images.githubusercontent.com/102974083/233579559-13e850b2-0147-46ad-9095-29d2945d2df0.png">
+<img width="583" alt="UNIT TEST DISTANCE CONVERTER" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8b9d9dff-88a0-4f72-9186-23e1b596dfa9">
 
 
 ## STAGE 3 REFACTORING
