@@ -40,24 +40,24 @@ Only one of the the following features is required to achieve an outstanding app
 #PROGRESS
 ##STAGE 1
 
-
+<p>
 <img width="657" alt="test1p10" src="https://user-images.githubusercontent.com/102974083/222480485-78e388f7-5fe6-4670-8e52-f01bffa6dd6d.png">
-
+</p>
 ###TEST STAGE1
-
+<p>
 <img width="344" alt="appstage1" src="https://user-images.githubusercontent.com/102974083/216579162-158eec0f-de87-49fb-ab18-013a416cc582.png">
-
+</p>
 ##Stage2
-
-<img width="398" alt="miles meter feet stage2" src="https://user-images.githubusercontent.com/102974083/216597537-a1577ff2-9bf0-465f-859e-8895ce29af97.png">
+<p>
+<img width="398" alt="miles meter feet stage2" src="https://user-images.githubusercontent.com/102974083/216597537-a1577ff2-9bf0-465f-859e-8895ce29af97.png"></p>
 
 Test Stage 2
-
+<p>
 <img width="583" alt="UNIT TEST DISTANCE CONVERTER" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8b9d9dff-88a0-4f72-9186-23e1b596dfa9">
-
+</p>
 
 ## STAGE 3 REFACTORING
-
+<p>
 <img width="242" alt="INTRO PROGRAM" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/d00eb30f-1a16-48c4-97b0-c2db56fea148">
 
 <img width="268" alt="meters to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/e69143bc-707a-4a02-bf74-6a0e2c703e4a">
@@ -84,18 +84,19 @@ Test Stage 2
 
 <img width="268" alt="meters to meters" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8c824604-a125-4428-9819-fa808ceb0279">
 
-
+</p>
 
 ###TESTING
-
+<p>
 <img width="658" alt="version 6 refactoring" src="https://user-images.githubusercontent.com/102974083/218120659-5fdf6e6d-c2a9-409a-982b-7ddb2918c100.png">
-
+</p>
+<p>
 <img width="290" alt="km to inches" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/14ad4b0e-c17e-4547-ad63-0d6b5aaad2b4">
 
 <img width="280" alt="km to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/c09ce580-b3fe-4d89-9435-c2191dc46729">
 
 <img width="293" alt="lightyears to kilometers" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/6b227e60-9c5a-4fb9-a8e8-7d0881d26f1e">
-
+</p>
 <img width="241" alt="meters to feet" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/6f87fed7-533a-4707-9818-817bec96cd59">
 
 <img width="265" alt="meters to kilometres" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4974338b-418b-4c84-ae87-ccd7f4bc10d5">
@@ -107,14 +108,14 @@ Test Stage 2
 <img width="299" alt="milimeters to feet" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/3ee7b803-a0e5-4cb4-b71c-7acdbb2cd90b">
 
 <img width="295" alt="CENTIMETER TO INCHES" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/2ae56445-e46c-4c6a-bdbc-0655def6128e">
-
+<p>
 <img width="331" alt="feet to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/b0c1a9d5-527f-454f-ac04-bd669fd70609">
-
+</p>
 
 ###UNIT TESTING
-
+<p>
 <img width="597" alt="TOTAL TESTS" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/e6e5af2a-9f10-4bec-aed4-cdd8bcccac9f">
-
+</p>
 <img width="583" alt="UNIT TEST DISTANCE CONVERTER" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8b9d9dff-88a0-4f72-9186-23e1b596dfa9">
 
 <img width="295" alt="CENTIMETER TO INCHES" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/9e44c87c-9cdc-4cda-8130-67c922b1d864">
@@ -136,13 +137,13 @@ Test Stage 2
 <img width="299" alt="milimeters to feet" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/17d711ed-37ba-434a-a39f-38f1da7cfcfc">
 
 <img width="347" alt="TEST UNICONVERTER 3" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/efbd2a11-41a5-4a37-b463-5a51c7b13eaf">
-
+<p>
 <img width="590" alt="Test UNIT CONVERTER 2" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/72c630aa-8643-4dd0-9663-d6f3a0ceea32">
-
+</p>
 ###CODE MATRIX VERSION 1
-
+<p>
 <img width="652" alt="code matrix app1 v1" src="https://user-images.githubusercontent.com/102974083/218120735-e5072818-8570-4414-8d16-78ac5a9b2ce7.png">
-
+</p>
 ###CODE MATRIX VERSION 2
 
 
@@ -176,34 +177,39 @@ Test Stage 2
 <img width="295" alt="CENTIMETER TO INCHES" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/c0f0ce14-2ade-4c29-820a-06f7e7625550">
 
 ### Screen Shot 2 
-
+<p>
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
-
+</p>
 <img width="256" alt="testp50" src="https://user-images.githubusercontent.com/102974083/222477810-e386fcdb-571f-4db9-9f33-b3a7dabb90e4.png">
 
 
 ### Screen Shot 3
+<p>
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+</p>
+<img width="366" alt="error" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/b51270f1-744e-4a79-b5ab-5ec8e45de629">
+
 ### Screen Shot 4
-Screen shots showing that the outstanding features are working
+<p>Screen shots showing that the outstanding features are working</p>
 <img width="373" alt="testp40" src="https://user-images.githubusercontent.com/102974083/222477905-fe1f7b82-1c60-48c9-b816-6788b99d6a66.png">
 <img width="290" alt="km to inches" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/25e81e59-1a0b-4feb-b8da-afe313e0aa1f">
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
+<p>
 <img width="597" alt="TOTAL TESTS" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/ab12eaf5-2c8a-4a92-8d97-585ce08c4744">
-<img width="583" alt="UNIT TEST DISTANCE CONVERTER" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/bdf5f780-cc0c-4539-bcd9-fb4386ed83a0">
+<img width="583" alt="UNIT TEST DISTANCE CONVERTER" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/bdf5f780-cc0c-4539-bcd9-fb4386ed83a0"></p>
 <img width="590" alt="Test UNIT CONVERTER 2" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/de9ff2b2-2ec0-40f0-9e2e-2df30b77fa10">
 
 
 ![Unit Testing](<img width="344" alt="appstage1" src="https://user-images.githubusercontent.com/102974083/216579162-158eec0f-de87-49fb-ab18-013a416cc582.png">)
 
-
+<p>
 <img width="583" alt="UNIT TEST DISTANCE CONVERTER" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8b9d9dff-88a0-4f72-9186-23e1b596dfa9">
-
+</p>
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
