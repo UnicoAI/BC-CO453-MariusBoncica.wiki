@@ -213,12 +213,12 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet   | miles = 2.0        | 10560|   |   1056  |ok  |
-| 02 | Feet to Miles    | feet = 10560      | 2.0 |    | 2.0     | ok |
-| 03 | Miles to Metres  | metres = 2.0      | 3218.69| | 3218.68 |ok  |
-| 04 | Metres to Miles  | metres = 3218.69  | 2.0|     | 2       | ok |
-| 05 | Metres to Feet  | metres = 2.0       | 6.56168| | 6.56168 |ok  |
-| 06 | Feet to Metres  | feet = 6.56168     | 2.0Z     | 2.0     | ok |
+| 01 | Miles to Feet    | miles = 2.0        | 10560|   |   1056  |ok  |
+| 02 | Feet to Miles    | feet = 10560       | 2.0 |    | 2.0     | ok |
+| 03 | Miles to Metres  | metres = 2.0       | 3218.69| | 3218.68 |ok  |
+| 04 | Metres to Miles  | metres = 3218.69   | 2.0|     | 2       | ok |
+| 05 | Metres to Feet   | metres = 2.0       | 6.56168| | 6.56168 |ok  |
+| 06 | Feet to Metres   | feet = 6.56168     | 2.0Z     | 2.0     | ok |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
