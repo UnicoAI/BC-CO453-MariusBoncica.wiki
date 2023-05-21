@@ -202,6 +202,7 @@ Screen shots showing that the outstanding features are working
 ![Unit Testing](<img width="344" alt="appstage1" src="https://user-images.githubusercontent.com/102974083/216579162-158eec0f-de87-49fb-ab18-013a416cc582.png">)
 
 
+<img width="583" alt="UNIT TEST DISTANCE CONVERTER" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8b9d9dff-88a0-4f72-9186-23e1b596dfa9">
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
