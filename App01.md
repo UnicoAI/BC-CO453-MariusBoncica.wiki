@@ -83,7 +83,7 @@ Test Stage 2
 <img width="265" alt="meters to kilometres" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/e536210e-fb38-4fc9-ba5a-c623d9f796c5">
 
 <img width="268" alt="meters to meters" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8c824604-a125-4428-9819-fa808ceb0279">
-th="331" alt="feet to miles" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/91611817-1fd3-4c3e-af4f-ccf02523da39">
+
 
 
 ###TESTING
