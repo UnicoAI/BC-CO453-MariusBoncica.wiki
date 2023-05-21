@@ -213,12 +213,12 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |1056  |ok |
-| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | ok|
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.68 |ok |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2 | ok|
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 |ok |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 |ok |
+| 01 | Miles to Feet   | miles = 2.0        | 10560   |   1056  |ok  |
+| 02 | Feet to Miles    | feet = 10560      | 2.0     | 2.0     | ok |
+| 03 | Miles to Metres  | metres = 2.0      | 3218.69 | 3218.68 |ok  |
+| 04 | Metres to Miles  | metres = 3218.69  | 2.0     | 2       | ok |
+| 05 | Metres to Feet  | metres = 2.0       | 6.56168 | 6.56168 |ok  |
+| 06 | Feet to Metres  | feet = 6.56168     | 2.0     | 2.0     | ok |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -239,7 +239,7 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 <img width="347" alt="TEST UNICONVERTER 3" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/a3323fa6-41ab-4882-9781-3de857c3f653">
 
 Final Web Version
-
+<pHave been tested all the functions of the application to convert distance from unit selcted to outout selected and displayed in the browser.</p>
 <img width="950" alt="iNTRO WEB" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8a739393-4d13-41cf-992b-371ce9884a94">
 <img width="941" alt="Web unit available" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/795c19b6-d496-41a7-8e83-8e0878818ec0">
 <img width="890" alt="WEB2" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/36e64f60-611f-4fc5-82c3-f6b1caeb9094">
