@@ -35,8 +35,9 @@ Views:</p>
 <p><img width="956" alt="APP01 MENU" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/fcf25d14-4c31-468f-b600-b469243b873c"></p>
 <p><img width="242" alt="INTRO PROGRAM" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/84112a85-0718-40d7-bd4c-756f2a8bf61d"></p>
 <P>
-[app01console.webm](https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4e6dde6e-c009-4df4-b41d-640f5f25e1d6)
-[app01web.webm](https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/373a1a4e-5f3e-4a9b-ac1a-9ae1dee497e1)
+<a 
+href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4e6dde6e-c009-4df4-b41d-640f5f25e1d6">Video App01 Console</a>
+<a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/373a1a4e-5f3e-4a9b-ac1a-9ae1dee497e1">Video App01 Web</a>
 
 </P>
 <p>2. App02: BMI Calculator</p>
