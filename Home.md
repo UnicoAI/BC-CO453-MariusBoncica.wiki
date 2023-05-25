@@ -8,27 +8,15 @@ Welcome to the BC-CO453-MariusBoncica wiki!
 **Module**: | CO453     |
 **Started**: | January 2023 |    
 
+## Applications
 1. App01: Distance Converter
 2. App02: BMI Calculator
 3. App03: Students Marks
 4. App04: Social Network
-5. App05: R-P-S Game: Console, Window Form And Web
-6. App06: RPG Mono Game
+5. App05: R-P-S Games(3 Versions): Console RPS, Window Form RPS And Web ASP.NET RPS
+6. App06: RPG Mono Game - SPACE Z
 
-Console Applications:
-1. App01: Distance Converter
-2. App02: BMI Calculator
-3. App03: Students Marks
-4. App04: Social Network
-5. App05: RPG / Space Game
-6. App06: RPS / Windows Form Game
-
-Web Applications:
-1. App01: Distance Converter
-2. App02: BMI Calculator
-3. App03: Students Marks
-4. App04: Social Network
-5. App05:RPS Web Game
+## Videos
 
 <p>Videos APP01</p>
 <P>
