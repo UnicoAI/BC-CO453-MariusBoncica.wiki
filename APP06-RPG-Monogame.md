@@ -42,7 +42,11 @@ Test Screenshots add it for start game, middle game, Win Game and Lost Game.
 <img width="634" alt="WonMono" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/0005fc66-c720-45fc-8d90-155af5234a09">
 <img width="635" alt="MOMO21" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/54cf6a92-dc65-479a-9a9c-355452886f88">
 
-
+## Video
+<p>Videos APP06</p>
+<p><a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/0fc9e55c-ade0-4790-8041-91f42ffb010c"> Video RPG Game Loose</a></p>
+<p><a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/483bda35-0710-45d8-97c1-c985925f7344"> Video RPG GAME Win</a></p>
+<p><a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/fba5b994-ccd4-4644-96dc-7e71b1703256">Video RPG Game Level 2</a></p>
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. The game can be improved by adding functions as collecting points by touching other space items.
