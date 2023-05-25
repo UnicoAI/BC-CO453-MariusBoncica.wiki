@@ -252,11 +252,13 @@ Final Web Version
 <img width="914" alt="WEB7" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/6606750d-4f87-4974-ae25-d0f2cb4ea90d">
 <img width="956" alt="APP01 MENU" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/16f8d680-6da0-4e16-b8b5-3afeaa8a2e27">
 ## Video
-1. App01 Console App
-[app01console.webm](https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/f9aba7bf-315b-400b-a80b-83e35be02e3f)
-
-2. App01 Web 
-[app01web.webm](https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/1a053234-f765-4c28-8a37-b9df48c1e062)
+1. App01  Video Console App
+<p>
+[app01console.webm](https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/f9aba7bf-315b-400b-a80b-83e35be02e3f)</p>
+<p>
+2. App01 Web  VideoM</p>
+<p>
+[app01web.webm](https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/1a053234-f765-4c28-8a37-b9df48c1e062)</p>
 
 ## Evaluation
 
