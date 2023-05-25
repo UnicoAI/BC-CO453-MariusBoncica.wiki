@@ -69,13 +69,14 @@ href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4e6dde6
 
 <p><img width="956" alt="APP01 MENU" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/fcf25d14-4c31-468f-b600-b469243b873c"></p>
 <p><img width="242" alt="INTRO PROGRAM" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/84112a85-0718-40d7-bd4c-756f2a8bf61d"></p>
-<P>
+<p>
 <a 
 href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4e6dde6e-c009-4df4-b41d-640f5f25e1d6">Video App01 Console</a></p>
 <p><a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/373a1a4e-5f3e-4a9b-ac1a-9ae1dee497e1">Video App01 Web</a>
 
 </P>
-## App02: BMI Calculator
+
+##  App02: BMI Calculator
 
 <p><img width="260" alt="APP 02 MOBILE VERSION" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/1987bc62-3d86-484f-8a1c-5902af288c87"></p>
 <p><img width="323" alt="app02 intro" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/2be2a079-8a1e-459d-a7a9-1766e55d61e1"></p>
@@ -84,7 +85,7 @@ href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4e6dde6
 <p>
 <a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/367d7562-e57c-46e9-9142-b0fc5789a5c3">Video App02 Web</a></p>
 
-## App03: Students Marks
+##  App03: Students Marks
 
 <p><img width="185" alt="APP03 REFACTORED INPUT" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/b00b6978-7665-4420-9450-eb4a876f618b"></p>
 <p><img width="341" alt="Mbile1" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/0db423af-65c7-49ca-a57f-731e5704c35e"></p>
@@ -94,7 +95,7 @@ href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4e6dde6
 <a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/93c18550-0163-4bae-9109-3598a6192ae5">Video App03</a>
 
 </p>
-## App04: Social Network
+##  App04: Social Network
 
 <p><img width="855" alt="Web homepage" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/9736fcfc-41b1-4a30-9ad1-add7606d4112"></p>
 <p><img width="190" alt="APP04 INTRO" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/39f997e3-c4ae-423d-88d6-f4a829c6daef"></p>
@@ -103,7 +104,7 @@ href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4e6dde6
 <p>
 <a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/b9bcbd8b-f44b-46d2-925a-3c8ae94f9fa6">Video App04 Console</a></p>
 
-## App05:RPS Web Game, Console and Window Form
+##  App05:RPS Web Game, Console and Window Form
 
 <p> <img width="230" alt="rps1" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/429a3364-4eab-4572-abec-81f1aa8fd633"></p>
 <p><img width="664" alt="RPS W1" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8246343a-12c8-4287-86f0-166159abc0d2"></p>
@@ -115,7 +116,7 @@ href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4e6dde6
 <p>
 <a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/aab055e2-2b5a-4af6-9524-949abd0bf221"> Video App 05 Web</a></p>
 
-## App06: RPG / Space Game
+##  App06: RPG / Space Game
 
 <p><img width="632" alt="MonoIntro" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/55a5fd51-3938-4463-98aa-10dfbf724320"></p>
 <p><a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/0fc9e55c-ade0-4790-8041-91f42ffb010c"> Video RPG Game Loose</a></p>
