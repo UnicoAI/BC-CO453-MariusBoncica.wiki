@@ -95,7 +95,7 @@ href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/4e6dde6
 <a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/93c18550-0163-4bae-9109-3598a6192ae5">Video App03</a>
 
 </p>
-##  App04: Social Network
+##   App04: Social Network
 
 <p><img width="855" alt="Web homepage" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/9736fcfc-41b1-4a30-9ad1-add7606d4112"></p>
 <p><img width="190" alt="APP04 INTRO" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/39f997e3-c4ae-423d-88d6-f4a829c6daef"></p>
