@@ -67,6 +67,16 @@ The user can:-
 ## Unit Testing
 <img width="574" alt="Unit Test RPS" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8781b2bb-7942-4593-9a65-2b0f1c7dda02">
 
+## Video
+
+<p>Videos APP05</p>
+<p>
+<a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/b0d23a93-8348-4607-b729-b136edfce286"> Video Rps Window Form</a></p>
+<p>
+<a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/23fe049c-13c8-46d0-88f3-fd93865de10d"> Video App05 Console</a></p>
+<p>
+<a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/aab055e2-2b5a-4af6-9524-949abd0bf221"> Video App 05 Web</a></p>
+
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. The Web application can be improved by adding a http request to save the username into http console log because is refreshing the browser and it deletes the record input it.
