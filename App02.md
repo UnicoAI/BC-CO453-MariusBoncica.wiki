@@ -159,6 +159,13 @@ Version 2
 <img width="356" alt="APP O2 MOBILE VERSION" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/d1189746-87f4-433c-896d-0f88bc0aa291">
 <img width="260" alt="APP 02 MOBILE VERSION" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/51656b83-2a40-4186-9f14-7bd7621db5f5">
 
+## Video
+<p>Videos APP02</p>
+<p>
+<a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/8b1cbf36-85a0-409a-bcfa-328ad721bb6c">Video App02 Console</a></p>
+<p>
+<a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/367d7562-e57c-46e9-9142-b0fc5789a5c3">Video App02 Web</a></p>
+
 ## Evaluation
 
 1. A GUI version can be created for a better user experience.
