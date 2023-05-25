@@ -79,6 +79,13 @@ Application is similar with Facebook and will allow user to:
 <img width="855" alt="Web homepage" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/be5d59cb-fec2-4358-b3a9-3d583aeda56e">
 <img width="915" alt="Web Intro 2" src="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/b3161940-a493-4df6-8730-8c980c21bbcc">
 
+## Video
+<p>Videos APP04</p>
+<p>
+<a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/66fd8974-0a31-40ef-ad52-b3237415cde7">Video App04 Web</a></p>
+<p>
+<a href="https://github.com/UnicoAI/BC-CO453-MariusBoncica/assets/102974083/b9bcbd8b-f44b-46d2-925a-3c8ae94f9fa6">Video App04 Console</a></p>
+
 
 ## Evaluation (10 Marks)
 **
